@@ -19,7 +19,7 @@
     "vite": "^6.2.3"
   },
   "dependencies": {
-    "es-toolkit": "^1.39.10",
+    "es-toolkit": "^1.54.0",
     "react": "^19.3.0",
     "react-dom": "^19.3.0",
     "react-is": "^19.3.0",
